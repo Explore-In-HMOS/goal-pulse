@@ -1,6 +1,6 @@
 /**
  * Sports Authentication App Theme
- * HarmonyOS NEXT Theme Configuration
+ * HarmonyOS Theme Configuration
  * Dark theme with green accent inspired by sports tracking app
  */
 
